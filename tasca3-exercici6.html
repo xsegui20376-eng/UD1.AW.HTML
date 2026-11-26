@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Taula A. Estructura</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        .menu {
+            margin-bottom: 20px;
+        }
+        .menu a {
+            color: #6a0dad;
+            text-decoration: underline;
+        }
+        table {
+            border-collapse: collapse;
+            width: 700px;
+            margin: 0 auto;
+        }
+        td {
+            border: 2px solid black;
+            padding: 10px;
+            text-align: center;
+            vertical-align: middle;
+            font-weight: bold;
+        }
+        .blau { background-color: #0000FF; color: white; height: 120px; width: 200px; }
+        .groc { background-color: #FFFF00; color: black; height: 80px; }
+        .vermell { background-color: #FF0000; color: white; height: 50px; }
+        .gris { background-color: #A9A9A9; color: black; height: 40px; }
+        .magenta { background-color: #FF00FF; color: white; height: 100px; }
+        .verd { background-color: #00FF00; color: black; height: 100px; }
+        .porpra { background-color: #4B0082; color: white; height: 60px; }
+        .gris-baix { background-color: #A9A9A9; color: black; height: 40px; }
+        .titol-taula {
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Menú</h1>
+    <div class="menu">
+        1. <a href="#">Taula A. Estructura</a><br>
+        2. <a href="#">Taula B. Resultat</a><br>
+        3. <a href="#">Objecte Insertat</a>
+    </div>
+
+    <div class="titol-taula">Taula A. Estructura</div>
+
+    <table>
+        <!-- Fila 1 -->
+        <tr>
+            <td class="blau" rowspan="2">Aquí va el formulari</td>
+            <td class="vermell" colspan="2">Aquí provar alguns estils de lletres</td>
+        </tr>
+        <!-- Fila 2 -->
+        <tr>
+            <td class="gris" colspan="2">Aquí provar tots els tipus d'enllaços</td>
+        </tr>
+        <!-- Fila 3 -->
+        <tr>
+            <td class="groc" rowspan="2">Inserirem un altre taula</td>
+            <td class="magenta">Exemple de llistes ordenades</td>
+            <td class="verd">Exemple de llistes desordenades</td>
+        </tr>
+        <!-- Fila 4 -->
+        <tr>
+            <td class="porpra" colspan="2">Inserirem una imatge</td>
+        </tr>
+        <!-- Fila 5 -->
+        <tr>
+            <td class="gris-baix" colspan="3">Aquí hi anirà el codi font</td>
+        </tr>
+    </table>
+
+</body>
+</html>

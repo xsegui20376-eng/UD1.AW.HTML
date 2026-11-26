@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Taula B. Resultat</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 15px;
+            background-color: #f0f0f0;
+        }
+        h1 {
+            font-size: 22px;
+            text-align: center;
+            margin: 5px 0 10px 0;
+        }
+        table.principal {
+            border-collapse: collapse;
+            width: 780px;
+            margin: 0 auto;
+            border: 2px solid black;
+        }
+        table.principal td {
+            border: 2px solid black;
+            padding: 6px;
+            vertical-align: top;
+        }
+        .blau {
+            background-color: #0000FF;
+            color: white;
+            width: 220px;
+            text-align: center;
+        }
+        .groc {
+            background-color: #FFFF00;
+            color: black;
+            text-align: center;
+            vertical-align: middle;
+        }
+        .vermell {
+            background-color: #FF0000;
+            color: white;
+            text-align: center;
+            height: 55px;
+        }
+        .gris {
+            background-color: #A9A9A9;
+            color: black;
+            text-align: center;
+            height: 40px;
+        }
+        .magenta {
+            background-color: #FF00FF;
+            color: white;
+            width: 50%;
+        }
+        .verd {
+            background-color: #00FF00;
+            color: black;
+            width: 50%;
+        }
+        .porpra {
+            background-color: #4B0082;
+            color: white;
+            text-align: center;
+            height: 90px;
+            vertical-align: middle;
+        }
+        .gris-baix {
+            background-color: #A9A9A9;
+            color: black;
+            text-align: center;
+            font-family: monospace;
+            font-size: 13px;
+            height: 45px;
+        }
+        .formulari {
+            text-align: left;
+            padding: 8px 12px;
+            font-size: 14px;
+        }
+        .formulari label {
+            display: inline-block;
+            width: 70px;
+        }
+        .formulari input[type="text"] {
+            width: 110px;
+            margin-bottom: 4px;
+        }
+        .formulari input[type="radio"],
+        .formulari input[type="checkbox"] {
+            margin: 0 3px 0 0;
+        }
+        .formulari select {
+            margin-bottom: 6px;
+        }
+        .formulari .botons {
+            text-align: center;
+            margin-top: 8px;
+        }
+        .formulari .botons input {
+            margin: 0 5px;
+            padding: 2px 12px;
+        }
+        table.prova {
+            border-collapse: collapse;
+            margin: 8px auto;
+            background-color: white;
+            color: black;
+        }
+        table.prova td {
+            border: 1px solid black;
+            width: 28px;
+            height: 22px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 2px;
+        }
+        .estils {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        .estils b { font-weight: bold; }
+        .estils i { font-style: italic; }
+        .estils u { text-decoration: underline; }
+        .estils mark { background-color: yellow; color: black; }
+        .estils small { font-size: 0.75em; }
+        .estils .log { text-decoration: overline; }
+        a {
+            color: #0000EE;
+            text-decoration: underline;
+            margin: 0 4px;
+        }
+        ul, ol {
+            margin: 6px 0 6px 25px;
+            padding: 0;
+            text-align: left;
+        }
+        .imatge-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+        }
+        .imatge-container img {
+            max-height: 70px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Taula B. Resultat</h1>
+
+    <table class="principal">
+        <!-- Fila 1: Formulari + estils de lletres -->
+        <tr>
+            <td class="blau formulari" rowspan="2">
+                <strong>Formulari</strong><br><br>
+                <label>Nom:</label>
+                <input type="text" name="nom"><br>
+                <label>Cognoms:</label>
+                <input type="text" name="cognoms"><br><br>
+                Sexe:
+                <input type="radio" name="sexe" value="home" id="home"> <label for="home" style="width:auto;">Home</label>
+                <input type="radio" name="sexe" value="dona" id="dona"> <label for="dona" style="width:auto;">Dona</label><br>
+                <input type="checkbox" name="estudis" id="estudis"> <label for="estudis" style="width:auto;">Estudis cursats</label><br>
+                Edat:
+                <select name="edat">
+                    <option>Entre 16 i 20</option>
+                    <option>Entre 21 i 30</option>
+                    <option>Més de 30</option>
+                </select><br>
+                <div class="botons">
+                    <input type="submit" value="Enviar">
+                    <input type="reset" value="Borrar">
+                </div>
+            </td>
+            <td class="vermell" colspan="2">
+                <div class="estils">
+                    <b>Negreta</b>
+                    <i>Itàlica</i>
+                    <u>marcada</u>
+                    <mark>Destacat</mark>
+                    “Entre comes”
+                    <small>Lletra petita</small>
+                    <span class="log">Remarcada log.</span>
+                    <sub>=</sub>
+                    m<sup>2</sup>
+                </div>
+            </td>
+        </tr>
+
+        <!-- Fila 2: enllaços -->
+        <tr>
+            <td class="gris" colspan="2">
+                Aquí provar tots els tipus d'enllaços<br>
+                <a href="#">Tornar al menú</a> |
+                <a href="tasca3-exercici6.html">Tornar a la Taula A. Estructura</a> |
+                <a href="https://www.google.com" target="_blank">Google</a> |
+                <a href="#">Calendari</a>
+            </td>
+        </tr>
+
+        <!-- Fila 3: nested table + llistes -->
+        <tr>
+            <td class="groc" rowspan="2">
+                <strong>Inserirem un altre taula</strong><br>
+                <table class="prova">
+                    <tr>
+                        <td rowspan="2">A</td>
+                        <td>B</td>
+                        <td>C</td>
+                        <td>D</td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">E</td>
+                        <td>F</td>
+                    </tr>
+                    <tr>
+                        <td>H</td>
+                        <td>I</td>
+                        <td colspan="2">G</td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">J</td>
+                        <td colspan="2">&nbsp;</td>
+                    </tr>
+                </table>
+                <small>Taula Prova</small>
+            </td>
+            <td class="magenta">
+                <strong>Exemple de llistes ordenades</strong>
+                <ol>
+                    <li>Aplicacions Web</li>
+                    <li>Sistemes operatius en xarxa</li>
+                    <li>Seguretat</li>
+                    <li>Bases de dades</li>
+                </ol>
+            </td>
+            <td class="verd">
+                <strong>Exemple de llistes desordenades</strong>
+                <ul>
+                    <li>Aplicacions Web</li>
+                    <li>Sistemes operatius en xarxa</li>
+                    <li>Seguretat</li>
+                    <li>Bases de dades</li>
+                </ul>
+            </td>
+        </tr>
+
+        <!-- Fila 4: imatge -->
+        <tr>
+            <td class="porpra" colspan="2">
+                <strong>Imatge</strong><br>
+                <div class="imatge-container">
+                    <!-- Substitueix per la teva imatge real si la tens -->
+                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjYwIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiMzMzMiLz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZmlsbD0iI2ZmZiIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPkltYXRnZTwvdGV4dD48L3N2Zz4=" alt="Imatge d'exemple">
+                </div>
+            </td>
+        </tr>
+
+        <!-- Fila 5: codi font -->
+        <tr>
+            <td class="gris-baix" colspan="3">
+                Aquí hi anirà el codi font<br>
+                <code>function comprovar(){ if (document.f1.nom.value==""){alert("Això no potser!"); return 0;} }</code>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
